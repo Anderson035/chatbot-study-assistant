@@ -49,16 +49,20 @@ This project was developed to explore AI integration, backend development, and f
 chatbot-study-assistant/
 │
 ├── app.py
+├── README.md
 ├── .env.example
 ├── .gitignore
-├── README.md
 │
-├── templates/
-│   └── index.html
+├── screenshots/
+│   ├── chatbot-home.png
+│   └── chatbot-conversation.png
 │
-└── static/
-    ├── style.css
-    └── script.js
+├── static/
+│   ├── script.js
+│   └── style.css
+│
+└── templates/
+    └── index.html
 ```
 
 ## ⚙️ Installation and Setup
